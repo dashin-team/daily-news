@@ -1,7 +1,7 @@
 {
- "date": "2026.11.28",
- "asof": "2026/11/28",
- "idx_note": "美股為美東 11/27（週五）收盤（中央社）；台股為 11/27（週五）收盤（中央社），11/28（週六）休市",
+ "date": "2026.11.29",
+ "asof": "2026/11/29",
+ "idx_note": "美股為美東 11/27（週五）收盤（中央社）；台股為 11/27（週五）收盤（中央社），11/28（週六）、11/29（週日）休市",
  "sources": "中央社、工商時報、今周刊、天下雜誌、臺灣銀行",
  "idx": [
   [
@@ -36,144 +36,144 @@
  ],
  "items": [
   {
-   "id": "gdp1328",
+   "id": "nuclear22",
    "cat": "財經",
-   "title": "今年經濟成長上修至13.28％ 近48年最高",
-   "short": "GDP上修13.28％　近48年最高",
-   "src": "工商時報",
+   "title": "廢除非核家園公投通過　經部：核電議題依3原則審慎推動",
+   "short": "廢核家園公投過關　經部依3原則推動",
+   "src": "中央社",
    "time": "2026/11/28",
-   "url": "https://www.ctee.com.tw/news/20261128700027-439901",
+   "url": "https://www.cna.com.tw/news/afe/202611280198.aspx",
    "top": 1
   },
   {
-   "id": "usbottom",
+   "id": "usweekahead",
    "cat": "財經",
-   "title": "美股止穩了嗎？分析師警告：恐怕還沒跌完，注意一指標",
-   "short": "美股止穩了嗎　分析師：恐還沒跌完",
-   "src": "天下雜誌",
-   "time": "2026/11/27",
-   "url": "https://www.cw.com.tw/article/5143924",
+   "title": "就業報告＋黃仁勳作證 牽動下周美股走勢",
+   "short": "就業報告＋黃仁勳作證　牽動美股",
+   "src": "工商時報",
+   "time": "2026/11/28",
+   "url": "https://www.ctee.com.tw/news/20261128700595-430702",
    "top": 2
   },
   {
-   "id": "light11",
+   "id": "twweek9pct",
    "cat": "財經",
-   "title": "10月景氣燈號連11紅史上最長　廠商看好比例高於看壞",
-   "short": "景氣燈號連11紅　刷新史上最長",
+   "title": "台股本週漲3274點　市值回升10.7兆至128.8兆元",
+   "short": "台股週漲3274點　市值回升10.7兆",
    "src": "中央社",
    "time": "2026/11/27",
-   "url": "https://www.cna.com.tw/news/afe/202611270201.aspx"
+   "url": "https://www.cna.com.tw/news/afe/202611270202.aspx"
   },
   {
-   "id": "asiarescue",
+   "id": "nvsupply",
    "cat": "財經",
-   "title": "中日韓接力政策挺股市 李強喊話護盤 陸港股強彈",
-   "short": "中日韓接力挺股市　陸港股強彈",
-   "src": "工商時報",
-   "time": "2026/11/28",
-   "url": "https://www.ctee.com.tw/news/20261128700030-439901"
-  },
-  {
-   "id": "cwweek",
-   "cat": "財經",
-   "title": "財經一週：川普關稅又來了、美國感恩節火雞漲價、習近平大清洗持續",
-   "short": "財經一週　川普301新關稅又來了",
+   "title": "黃仁勳回歸，輝達供應商怎麼看？",
+   "short": "黃仁勳回歸　供應鏈喜憂參半",
    "src": "天下雜誌",
-   "time": "2026/11/27",
-   "url": "https://www.cw.com.tw/article/5143928"
+   "time": "2026/11/24",
+   "url": "https://www.cw.com.tw/article/5143875"
   },
   {
-   "id": "tsfhq3",
+   "id": "xiejinhe",
+   "cat": "財經",
+   "title": "外資賣超2兆、香港對沖基金不要命放空台股衝著選舉來？謝金河：國安基金護住台積電，張錫又發出買進訊號",
+   "short": "謝金河：國安基金護住台積電",
+   "src": "今周刊",
+   "time": "2026/11/28",
+   "url": "https://www.businesstoday.com.tw/article/category/183008/post/202611280007/"
+  },
+  {
+   "id": "firstfh",
    "cat": "保險理財",
-   "title": "台新新光金前3季獲利達642億元　股利發放考量3因素",
-   "short": "台新新光金前3季賺642億",
+   "title": "第一金：目標股利配發率6成以上　評估證券壽險子公司增資",
+   "short": "第一金股利配發率拚6成以上",
    "src": "中央社",
    "time": "2026/11/27",
-   "url": "https://www.cna.com.tw/news/afe/202611270209.aspx",
+   "url": "https://www.cna.com.tw/news/afe/202611270255.aspx",
    "top": 3
   },
   {
-   "id": "cathay376",
+   "id": "cathaydiv6",
    "cat": "保險理財",
-   "title": "國泰金法說會》股海大賺 國壽前三季台股收益率飆37.6％",
-   "short": "國壽台股收益率　飆37.6％",
+   "title": "國泰金全年股利 法人估上6元",
+   "short": "國泰金股利　法人估上看6元",
    "src": "工商時報",
-   "time": "2026/11/27",
-   "url": "https://www.ctee.com.tw/news/20261127701080-430304",
+   "time": "2026/11/28",
+   "url": "https://www.ctee.com.tw/news/20261128700040-430304",
    "top": 4
   },
   {
-   "id": "etf406a",
+   "id": "giftedhouse",
    "cat": "保險理財",
-   "title": "00406A跌到6塊多，不到49萬就能月領1萬！能取代0056、00878、00919？若配息縮水，每月現金流剩多少",
-   "short": "00406A跌到6元多　月領1萬要多少",
+   "title": "爸媽送的房子轉手賣 房地合一稅怎麼算？他照填父親1,200萬買價 慘遭補稅逾21萬元",
+   "short": "受贈房地出售　成本算錯遭補稅",
+   "src": "工商時報",
+   "time": "2026/11/28",
+   "url": "https://www.ctee.com.tw/news/20261128700017-430103"
+  },
+  {
+   "id": "etfera",
+   "cat": "保險理財",
+   "title": "投資行為大轉型 ETF變主流 「全民懂投資」時代來了",
+   "short": "ETF受益人數1958萬　全民投資時代",
    "src": "今周刊",
    "time": "2026/11/27",
-   "url": "https://www.businesstoday.com.tw/article/category/183013/post/202611270015/",
+   "url": "https://www.businesstoday.com.tw/article/category/183008/post/202611270037/",
    "top": 5
   },
   {
-   "id": "postlife",
+   "id": "genzwealth",
    "cat": "保險理財",
-   "title": "中華郵政海外操盤績效曝光！1.27兆自操連三年跑輸資金成本 壽險資金報酬僅0.08％",
-   "short": "郵政壽險海外自操　報酬僅0.08％",
-   "src": "工商時報",
-   "time": "2026/11/27",
-   "url": "https://www.ctee.com.tw/news/20261127700193-430304"
-  },
-  {
-   "id": "fisell",
-   "cat": "保險理財",
-   "title": "外資單周賣超2900億、永豐金砍15萬張！金融股打下來能買？台股週線收紅穩了？選後40天勝率意外超高",
-   "short": "外資單周賣2900億　金融股遭倒貨",
-   "src": "今周刊",
-   "time": "2026/11/27",
-   "url": "https://www.businesstoday.com.tw/article/category/183008/post/202611270023/"
-  },
-  {
-   "id": "cuffrot",
-   "cat": "健康醫療",
-   "title": "瘋選戰突無法舉手搖旗　醫：旋轉肌過度使用破裂",
-   "short": "瘋選戰搖旗　旋轉肌破裂",
-   "src": "中央社",
-   "time": "2026/11/27",
-   "url": "https://www.cna.com.tw/news/ahel/202611270092.aspx"
-  },
-  {
-   "id": "psynurse",
-   "cat": "健康醫療",
-   "title": "8縣市無精神護理之家？衛福部：早與既有體系合併",
-   "short": "8縣市無精神護理之家　衛福部說明",
-   "src": "中央社",
-   "time": "2026/11/27",
-   "url": "https://www.cna.com.tw/news/ahel/202611270195.aspx"
-  },
-  {
-   "id": "dengue10",
-   "cat": "健康醫療",
-   "title": "高雄鼓山登革熱群聚再增3例　發送3千則簡訊示警",
-   "short": "鼓山登革熱群聚增至10例",
-   "src": "中央社",
-   "time": "2026/11/27",
-   "url": "https://www.cna.com.tw/news/ahel/202611270213.aspx"
-  },
-  {
-   "id": "walk6",
-   "cat": "健康醫療",
-   "title": "健身教練：60歲後該改掉的6個走路習慣",
-   "short": "60歲後　該改掉的6個走路習慣",
+   "title": "Z世代累積財富更快　敬老轉催生，嬰兒潮黃金年代到尾聲",
+   "short": "Z世代累積財富更快　嬰兒潮優勢見頂",
    "src": "天下雜誌",
-   "time": "2026/11/27",
-   "url": "https://www.cw.com.tw/article/5143925"
+   "time": "2026/11/24",
+   "url": "https://www.cw.com.tw/article/5143840"
   },
   {
-   "id": "toothloss",
+   "id": "sakaguchi",
    "cat": "健康醫療",
-   "title": "缺牙不只是少一顆牙 從骨流失到全身健康的連鎖效應",
-   "short": "缺牙不處理　骨流失連鎖效應",
+   "title": "諾貝爾生醫獎得主台大開講　坂口志文說免疫也談AI",
+   "short": "諾貝爾得主坂口志文台大開講",
+   "src": "中央社",
+   "time": "2026/11/28",
+   "url": "https://www.cna.com.tw/news/ahel/202611280067.aspx"
+  },
+  {
+   "id": "stroke6",
+   "cat": "健康醫療",
+   "title": "蹲下站起來突然黑了一下，竟是中風警訊？病人們事後回想「發病前6個真實前兆」：身體早就瘋狂求救過",
+   "short": "中風前兆別輕忽　6個真實警訊",
    "src": "今周刊",
    "time": "2026/11/27",
-   "url": "https://www.businesstoday.com.tw/article/category/183029/post/202611270038/"
+   "url": "https://www.businesstoday.com.tw/article/category/183029/post/202611260044/"
+  },
+  {
+   "id": "electionsyn",
+   "cat": "健康醫療",
+   "title": "你有「選舉症候群」嗎？工程師狂看選舉新聞，選前亢奮緊繃、選後提不起勁上班…醫公開5大減壓方式",
+   "short": "選後失落提不起勁　醫教5招減壓",
+   "src": "今周刊",
+   "time": "2026/11/27",
+   "url": "https://www.businesstoday.com.tw/article/category/183029/post/202611260040/"
+  },
+  {
+   "id": "shortvideo",
+   "cat": "健康醫療",
+   "title": "長輩看AI短劇看到「殭屍滑動」、「眼前一片白霧」　要怎麼戒掉豪門、小三的毒？",
+   "short": "長輩沉迷短劇　專家憂增失智風險",
+   "src": "天下雜誌",
+   "time": "2026/11/24",
+   "url": "https://www.cw.com.tw/article/5143867"
+  },
+  {
+   "id": "medexpo",
+   "cat": "健康醫療",
+   "title": "智慧醫療零距離 2026台灣醫療科技展 童醫院解密健康",
+   "short": "醫療科技展12/3登場　童綜合辦講座",
+   "src": "工商時報",
+   "time": "2026/11/28",
+   "url": "https://www.ctee.com.tw/news/20261128700452-431205"
   }
  ],
  "posters": [
