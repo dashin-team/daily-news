@@ -1,64 +1,64 @@
 {
   "source": "臺灣銀行牌告匯率",
   "source_url": "https://rate.bot.com.tw/xrt?Lang=zh-TW",
-  "listed_at": "2026/12/06 05:31",
+  "listed_at": "2026/12/09 06:11",
   "listed_note": "牌價最新掛牌時間（台北時間）",
-  "fetched_at": "2026-12-05T22:25:00Z",
-  "page_note": "2026/12/06（週日）05:31 掛牌（臺銀牌價最新掛牌時間）；漲跌較 12/05 06:11 掛牌（前一版報紙所載即期賣出）。歐元、港幣、英鎊同頁列出現金與即期買賣價，不列漲跌。紅漲綠跌灰平。",
-  "poster_note": "臺銀即期賣出匯率（新台幣／1外幣）12/06 05:31；漲跌較 12/05 06:11",
+  "fetched_at": "2026-12-08T22:30:00Z",
+  "page_note": "2026/12/09（週三）06:11 掛牌（臺銀牌價最新掛牌時間）；漲跌較 12/06 05:31 掛牌（前一版報紙所載即期賣出）。歐元、港幣、英鎊同頁列出現金與即期買賣價，不列漲跌。紅漲綠跌灰平。",
+  "poster_note": "臺銀即期賣出匯率（新台幣／1外幣）12/09 06:11；漲跌較 12/06 05:31",
   "compare_to": {
-    "listed_at": "2026/12/05 06:11",
-    "note": "前一版南恩新聞報報所載臺銀即期賣出（2026/12/05 06:11 掛牌）。僅美元、澳幣、日圓、人民幣列漲跌。"
+    "listed_at": "2026/12/06 05:31",
+    "note": "前一版南恩新聞報報所載臺銀即期賣出（2026/12/06 05:31 掛牌）。僅美元、澳幣、日圓、人民幣列漲跌。"
   },
   "currencies": [
     {
       "code": "USD",
       "name": "美元",
       "unit": 1,
-      "cash_buy": "32.595",
-      "cash_sell": "33.265",
-      "spot_buy": "32.92",
-      "spot_sell": "33.07",
+      "cash_buy": "32.58",
+      "cash_sell": "33.25",
+      "spot_buy": "32.905",
+      "spot_sell": "33.055",
       "prev_spot_sell": "33.07"
     },
     {
       "code": "AUD",
       "name": "澳幣",
       "unit": 1,
-      "cash_buy": "21.34",
-      "cash_sell": "22.12",
-      "spot_buy": "21.555",
-      "spot_sell": "21.9",
+      "cash_buy": "21.31",
+      "cash_sell": "22.09",
+      "spot_buy": "21.525",
+      "spot_sell": "21.87",
       "prev_spot_sell": "21.9"
     },
     {
       "code": "JPY",
       "name": "日圓",
       "unit": 1,
-      "cash_buy": "0.1962",
-      "cash_sell": "0.209",
-      "spot_buy": "0.203",
-      "spot_sell": "0.208",
+      "cash_buy": "0.196",
+      "cash_sell": "0.2088",
+      "spot_buy": "0.2028",
+      "spot_sell": "0.2078",
       "prev_spot_sell": "0.208"
     },
     {
       "code": "CNY",
       "name": "人民幣",
       "unit": 1,
-      "cash_buy": "4.854",
-      "cash_sell": "5.016",
-      "spot_buy": "4.921",
-      "spot_sell": "4.981",
+      "cash_buy": "4.845",
+      "cash_sell": "5.007",
+      "spot_buy": "4.912",
+      "spot_sell": "4.972",
       "prev_spot_sell": "4.981"
     },
     {
       "code": "EUR",
       "name": "歐元",
       "unit": 1,
-      "cash_buy": "34.92",
-      "cash_sell": "36.26",
-      "spot_buy": "35.435",
-      "spot_sell": "36.035"
+      "cash_buy": "35.02",
+      "cash_sell": "36.36",
+      "spot_buy": "35.535",
+      "spot_sell": "36.135"
     },
     {
       "code": "HKD",
@@ -73,10 +73,10 @@
       "code": "GBP",
       "name": "英鎊",
       "unit": 1,
-      "cash_buy": "41.67",
-      "cash_sell": "43.79",
-      "spot_buy": "42.565",
-      "spot_sell": "43.195"
+      "cash_buy": "41.74",
+      "cash_sell": "43.86",
+      "spot_buy": "42.635",
+      "spot_sell": "43.265"
     }
   ]
 }
